@@ -1,0 +1,4 @@
+*.xml.real
+*.zip
+build/
+.gradle/
